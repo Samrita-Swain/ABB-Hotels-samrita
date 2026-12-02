@@ -39,21 +39,24 @@ const AboutOne: FC = () => {
             >
               <div className='section-wrapper tw-mb-14'>
                 <h6 className='section-subtitle tw-text-xl fw-medium text-uppercase tw-mb-4 text-main-600'>
-                  Experience Comfort and Elegance
+                  A COMMITMENT
+TO QUALITY HOSPITALITY.
                 </h6>
                 <h2 className='section-title fw-normal tw-mb-7 tw-char-animation'>
                   Luxury, Comfort &amp; Hospitality – Reasons to Stay With Us
                 </h2>
                 <p className='tw-text-lg'>
-                  Welcome to ABB Hotel, Bhubaneswar, where refined elegance meets
-                  modern comfort. Enjoy thoughtfully designed rooms, warm hospitality,
-                  and a relaxing atmosphere that makes every stay truly special.
-                </p>
-                <br />
-                <p className='tw-text-lg'>
-                  Whether you are visiting for business or leisure, ABB Hotel offers
-                  a welcoming retreat with comfortable accommodations, modern
-                  amenities, and attentive service tailored to your needs.
+                 Welcome to ABB Hotel, your trusted destination for a comfortable stay in Patia,
+Bhubaneswar. With warm hospitality, clean rooms, reasonable pricing and helpful staff,
+we aim to make every guest feel welcome. Together, these make us a worthwhile choice
+for those looking for the best hotel in Patia, Bhubaneswar.</p>
+<br />
+<p>
+If you are searching for hotels near KIIT University, ABB Hotel offers a convenient place
+to stay, helping you save travel time when visiting the university or nearby areas. Our
+hotel is also close to Infocity, making it a practical choice for business and leisure
+travellers. From check-in to check-out, we focus on providing a pleasant, relaxing and
+hassle-free stay.
                 </p>
               </div>
               <div
