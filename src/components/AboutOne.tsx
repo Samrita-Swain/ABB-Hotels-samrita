@@ -51,7 +51,7 @@ Bhubaneswar. With warm hospitality, clean rooms, reasonable pricing and helpful 
 we aim to make every guest feel welcome. Together, these make us a worthwhile choice
 for those looking for the best hotel in Patia, Bhubaneswar.</p>
 <br />
-<p>
+<p className='tw-text-lg'>
 If you are searching for hotels near KIIT University, ABB Hotel offers a convenient place
 to stay, helping you save travel time when visiting the university or nearby areas. Our
 hotel is also close to Infocity, making it a practical choice for business and leisure
