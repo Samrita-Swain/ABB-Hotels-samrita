@@ -111,7 +111,7 @@ const DiscoverOne: FC = () => {
                         width={509}
                         height={569}
                         className='tw-rounded-xl'
-                        src='/assets/images/abb-hotel/rooms/38.webp'
+                        src='/assets/images/abb-hotel/king-bed.webp'
                         alt='thumb'
                         style={{ height: '500px', objectFit: 'cover' }}
                       />
@@ -177,7 +177,7 @@ const DiscoverOne: FC = () => {
                         width={510}
                         height={568}
                         className='tw-rounded-xl'
-                        src='/assets/images/abb-hotel/rooms/25.webp'
+                        src='/assets/images/abb-hotel/interior/sitting-area.webp'
                         alt='thumb'
                         style={{ height: '500px', objectFit: 'cover' }}
                       />

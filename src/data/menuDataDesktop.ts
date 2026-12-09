@@ -21,7 +21,7 @@ export const desktopMenuData: DesktopMenuItem[] = [
   {
     label: "Home",
     type: "link",
-    link: "#home",
+    link: "/",
     // megaItems: [
     //   {
     //     title: "Home One",
@@ -58,7 +58,7 @@ export const desktopMenuData: DesktopMenuItem[] = [
   {
     label: "Gallery",
     type: "link",
-    link: "#gallery",
+    link: "/gallery",
   },
   {
     label: "Facilities",

@@ -127,7 +127,7 @@ const AdvanceArea: FC = () => {
                   <Image
                     width={271}
                     height={343}
-                    src='/assets/images/abb-hotel/rooms/28.webp'
+                    src='/assets/images/abb-hotel/interior/sitting-area.webp'
                     alt='thumb'
                     style={{ height: '325px', objectFit: 'cover' }}
                   />

@@ -84,7 +84,7 @@ const FooterOne: FC = () => {
                     </li>
                     <li>
                       <Link
-                        href='#gallery'
+                        href='/gallery'
                         className='text--white hover-text-main-600 hover-underline'
                       >
                         Elegant Gallery
