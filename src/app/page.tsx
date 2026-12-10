@@ -25,6 +25,7 @@ import ClientTwo from "@/components/ClientTwo";
 import ReservationOne from "@/components/ReservationOne";
 import FeatureTwo from "@/components/FeatureTwo";
 import ServicesCard from "@/components/ServicesCard";
+import FAQSection from "@/components/FAQSection";
 
 export const generateMetadata = async (): Promise<Metadata> => {
   return {
@@ -122,6 +123,9 @@ export default function Home() {
 
       {/* Contact Info */}
       <ContactInner />
+
+
+      <FAQSection />
 
 
       {/* FooterOne */}
