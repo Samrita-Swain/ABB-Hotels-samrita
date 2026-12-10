@@ -34,11 +34,11 @@ const AdvanceArea: FC = () => {
                 </div>
                 <div className='advance-content d-flex align-items-center justify-content-between flex-wrap tw-px-4 tw-py-4'>
                   <h6 className='tw-text-2xl fw-normal mb-0'>
-                    <Link href='#'>Exterior</Link>
+                    <Link href='/gallery'>Exterior</Link>
                   </h6>
                   <Link
                     className='advance-btn tw-w-10 tw-h-10 lh-1 d-inline-flex align-items-center justify-content-center rounded-circle text-heading hover-bg-main-600 hover-border-main-600 hover-text-heading'
-                    href='#'
+                    href='/gallery'
                   >
                     <span>
                       <i className='ph ph-arrow-right' />
@@ -59,11 +59,11 @@ const AdvanceArea: FC = () => {
                 </div>
                 <div className='advance-content d-flex align-items-center justify-content-between flex-wrap tw-px-4 tw-py-4'>
                   <h6 className='tw-text-2xl fw-normal mb-0'>
-                    <Link href='#'>Interior</Link>
+                    <Link href='/gallery'>Interior</Link>
                   </h6>
                   <Link
                     className='advance-btn tw-w-10 tw-h-10 lh-1 d-inline-flex align-items-center justify-content-center rounded-circle text-heading hover-bg-main-600 hover-border-main-600 hover-text-heading'
-                    href='#'
+                    href='/gallery'
                   >
                     <span>
                       <i className='ph ph-arrow-right' />
@@ -84,11 +84,11 @@ const AdvanceArea: FC = () => {
                 </div>
                 <div className='advance-content d-flex align-items-center justify-content-between flex-wrap tw-px-4 tw-py-4'>
                   <h6 className='tw-text-2xl fw-normal mb-0'>
-                    <Link href='#'>Stays</Link>
+                    <Link href='/gallery'>Stays</Link>
                   </h6>
                   <Link
                     className='advance-btn tw-w-10 tw-h-10 lh-1 d-inline-flex align-items-center justify-content-center rounded-circle text-heading hover-bg-main-600 hover-border-main-600 hover-text-heading'
-                    href='#'
+                    href='/gallery'
                   >
                     <span>
                       <i className='ph ph-arrow-right' />
@@ -109,11 +109,11 @@ const AdvanceArea: FC = () => {
                 </div>
                 <div className='advance-content d-flex align-items-center justify-content-between flex-wrap tw-px-4 tw-py-4'>
                   <h6 className='tw-text-2xl fw-normal mb-0'>
-                    <Link href='#'>Reception</Link>
+                    <Link href='/gallery'>Reception</Link>
                   </h6>
                   <Link
                     className='advance-btn tw-w-10 tw-h-10 lh-1 d-inline-flex align-items-center justify-content-center rounded-circle text-heading hover-bg-main-600 hover-border-main-600 hover-text-heading'
-                    href='#'
+                    href='/gallery'
                   >
                     <span>
                       <i className='ph ph-arrow-right' />
@@ -134,11 +134,11 @@ const AdvanceArea: FC = () => {
                 </div>
                 <div className='advance-content d-flex align-items-center justify-content-between flex-wrap tw-px-4 tw-py-4'>
                   <h6 className='tw-text-2xl fw-normal mb-0'>
-                    <Link href='#'>Sitting Area</Link>
+                    <Link href='/gallery'>Sitting Area</Link>
                   </h6>
                   <Link
                     className='advance-btn tw-w-10 tw-h-10 lh-1 d-inline-flex align-items-center justify-content-center rounded-circle text-heading hover-bg-main-600 hover-border-main-600 hover-text-heading'
-                    href='#'
+                    href='/gallery'
                   >
                     <span>
                       <i className='ph ph-arrow-right' />

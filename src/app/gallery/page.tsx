@@ -14,9 +14,9 @@ import GalleryTab from "@/components/GalleryTab";
 
 export const generateMetadata = async (): Promise<Metadata> => {
   return {
-    title: "Best Hotel in Patia, Bhubaneswar Near KIIT and Infocity - ABB Hotel",
+    title: "ABB Hotel Gallery in Bhubaneswar",
     description:
-      "Stay at ABB Hotel in Patia, Bhubaneswar, near KIIT University and Infocity. Enjoy elegant rooms, modern amenities, warm hospitality and a comfortable stay for business or leisure.",
+      "Explore ABB Hotel's gallery featuring elegant rooms, beautiful interiors, reception, and hotel amenities. Discover a comfortable stay in Patia, Bhubaneswar.",
       alternates: {
     canonical: "https://abbhotels.in/gallery",
   },
