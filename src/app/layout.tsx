@@ -5,6 +5,47 @@ import CustomGSAP from "@/helper/CustomGsap";
 import { Marcellus } from "next/font/google";
 import "./globals.css";
 
+const hotelSchema = {
+  "@context": "https://schema.org",
+  "@type": "Hotel",
+  "name": "ABB Hotel",
+  "image": "https://abbhotels.in/assets/images/abb-hotel/exterior/50.webp",
+  "@id": "https://abbhotels.in/",
+  "url": "https://abbhotels.in/",
+  "telephone": "7077490555",
+  "priceRange": "₹1,300–₹2,400",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Plot No. 370/3059, behind Toyota Showroom, Sishu Vihar, Patia, Bhubaneswar, Odisha 751024",
+    "addressLocality": "Bhubaneswar",
+    "postalCode": "751024",
+    "addressCountry": "IN"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 20.3416961,
+    "longitude": 85.81232539999999
+  },
+  "openingHoursSpecification": {
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    "opens": "06:00",
+    "closes": "23:30"
+  },
+  "sameAs": [
+    "https://www.instagram.com/abbhotels_official/",
+    "https://www.facebook.com/people/ABB-Hotels/61596589056036/"
+  ]
+};
+
 /* Marcellus – Google Font */
 const marcellus = Marcellus({
   subsets: ["latin"],
@@ -61,6 +102,13 @@ export default function RootLayout({
         </ErrorBoundary>
 
         {children}
+        {/* ABB Hotel Schema */}
+<script
+  type="application/ld+json"
+  dangerouslySetInnerHTML={{
+    __html: JSON.stringify(hotelSchema).replace(/</g, "\\u003c"),
+  }}
+/>
       </body>
     </html>
   );

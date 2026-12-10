@@ -134,7 +134,7 @@ export default function FAQSection() {
         }}
       />
 
-      <div className="abb-faq-container">
+      <div className="abb-faq-container container">
 
         {/* LEFT CONTENT */}
         <div className="abb-faq-intro">
