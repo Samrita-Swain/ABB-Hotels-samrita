@@ -225,6 +225,13 @@ const galleryImages: GalleryImage[] = [
     image: "/assets/images/abb-hotel/sitting-area/DSC_3337.webp",
     size: "large",
   },
+  
+  {
+    id: 33,
+    category: "Interior",
+    image: "/assets/images/abb-hotel/interior/6-optimized.webp",
+    size: "large",
+  },
 ];
 
 // ======================================
@@ -537,7 +544,6 @@ export default function GalleryPage() {
             <div className="lightbox-caption">
               <span>{selectedImage.category}</span>
 
-              <h3>{selectedImage.category}</h3>
 
               <p>
                 {selectedIndex + 1} / {filteredImages.length}

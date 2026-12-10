@@ -11095,6 +11095,9 @@ input:focus, input:focus-visible {
   color: #fff;
   background: transparent;
   cursor: pointer;
+  display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .lightbox-close {

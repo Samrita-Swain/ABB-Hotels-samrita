@@ -58,7 +58,7 @@ export const menuData: MenuItem[] = [
   },
   {
     label: "Gallery",
-    link: "#gallery",
+    link: "/gallery",
   },
   {
     label: "Accommodation",
