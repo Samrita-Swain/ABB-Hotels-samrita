@@ -58,7 +58,7 @@ export async function generateMetadata() {
   return {
     title: {
       default: "Best Hotel in Patia, Bhubaneswar Near KIIT and Infocity - ABB Hotel",
-      template: "%s | ABB Hotel",
+      template: "%s",
     },
     description: "Stay at ABB Hotel in Patia, Bhubaneswar, near KIIT University and Infocity. Enjoy elegant rooms, modern amenities, warm hospitality and a comfortable stay for business or leisure.",
     robots: {
