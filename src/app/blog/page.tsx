@@ -10,9 +10,9 @@ import BlogInner from "@/components/BlogInner";
 
 export const generateMetadata = async (): Promise<Metadata> => {
    return {
-    title: "Best Hotel in Patia, Bhubaneswar Near KIIT and Infocity - ABB Hotel",
+    title: "ABB Hotel Travel Blog | Patia and Bhubaneswar",
     description:
-      "Stay at ABB Hotel in Patia, Bhubaneswar, near KIIT University and Infocity. Enjoy elegant rooms, modern amenities, warm hospitality and a comfortable stay for business or leisure.",
+      "Explore travel tips for Patia and Bhubaneswar, discover nearby attractions, KIIT and Infocity, and find useful local guides for visitors staying in the area.",
       alternates: {
     canonical: "https://abbhotels.in/blog",
   },
