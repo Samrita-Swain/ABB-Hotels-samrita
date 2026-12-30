@@ -88,32 +88,7 @@ const BannerOne: FC = () => {
         </div>
       </section>
 
-      {/* Floating Call & WhatsApp Buttons */}
-      <div className="floating-contact-buttons">
-
-        {/* Call Button */}
-        <a
-          href="tel:+917077490555"
-          className="floating-contact-btn call-btn"
-          aria-label="Call ABB Hotel at 70774 90555"
-          title="Call Now"
-        >
-          <i className="ph-fill ph-phone" aria-hidden="true" />
-        </a>
-
-        {/* WhatsApp Button */}
-        <a
-          href="https://wa.me/917077490555"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="floating-contact-btn whatsapp-btn"
-          aria-label="Chat with ABB Hotel on WhatsApp"
-          title="WhatsApp"
-        >
-          <i className="ph-fill ph-whatsapp-logo" aria-hidden="true" />
-        </a>
-
-      </div>
+     
     </>
   );
 };

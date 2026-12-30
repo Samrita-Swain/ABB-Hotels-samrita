@@ -28,6 +28,7 @@ const Breadcrumb: FC<BreadcrumbProps> = ({ title, sub_title }) => {
           </div>
         </div>
       </div>
+      
     </section>
   );
 };
