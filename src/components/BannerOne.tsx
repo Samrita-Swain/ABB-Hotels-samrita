@@ -23,7 +23,7 @@ const BannerOne: FC = () => {
         <div className="container">
           <div className="row align-items-center justify-content-between">
             <div className="col-xl-8 col-lg-8">
-              <div className="position-relative z-2">
+              <div className="position-relative">
                 <h6 className="banner-subtitle tw-text-xl text-uppercase text-white tw-mb-9">
                   EXPERIENCE ELEGANCE & COMFORT
                 </h6>
