@@ -68,6 +68,10 @@ export async function generateMetadata() {
     verification: {
       google: "ShpBQKw9gUChGfa5JH_0i7nnETz9w9cJHO1zmA35Tu8",
     },
+     icons: {
+    icon: "/assets/images/abb-hotel/logo-golden.webp",
+    apple: "/assets/images/abb-hotel/apple-logo-golden.webp",
+  },
   };
 }
 

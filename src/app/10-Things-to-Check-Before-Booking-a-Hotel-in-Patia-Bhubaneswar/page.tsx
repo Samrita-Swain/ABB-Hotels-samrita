@@ -5,6 +5,7 @@ import Preloader from "@/helper/Preloader";
 import Breadcrumb from "@/components/Breadcrumb";
 import FooterOne from "@/components/FooterOne";
 import ReservationOne from "@/components/ReservationOne";
+
 import BlogDetailsInner from "@/components/BlogDetailsInner";
 import HeaderOne from "@/components/HeaderOne";
 import Link from "next/link";
@@ -47,16 +48,20 @@ const Page: React.FC = () => {
     <div>
       <div className="tw-mb-14">
 
-        {/* Main Blog Image */}
-        <div className="position-relative z-1 tw-mb-7 tw_fade_anim">
-          <Image
-            width={804}
-            height={473}
-            className="tw-rounded-2xl w-100"
-            src="/assets/images/thumbs/abb-1-desktop.webp"
-            alt="Hotel booking tips in Patia Bhubaneswar"
-          />
-        </div>
+    <div
+  className="cta-area blog-img py-120 position-relative z-1 tw-mx-11 tw-rounded-3xl overflow-hidden"
+  style={{
+    backgroundImage: "url('/assets/images/thumbs/abb-1-desktop.webp')",
+    backgroundSize: "100% auto",
+    backgroundPosition: "center",
+    backgroundRepeat: "no-repeat",
+    height: "auto",
+  }}
+>
+  {/* Your content here */}
+</div>
+      
+    </div>
 
         {/* Blog Information */}
         <div className="tw-mb-4 d-flex align-items-center tw-gap-205 flex-wrap tw_fade_anim">
@@ -457,7 +462,7 @@ const Page: React.FC = () => {
       </div>
 
     </div>
-  </div>
+ 
 </section>
 
 

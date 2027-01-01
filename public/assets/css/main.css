@@ -11875,3 +11875,13 @@ input:focus, input:focus-visible {
     font-size: 12px;
   }
 }
+
+
+@media (min-width: 992px) {
+    .cta-area.blog-img{
+        height: 500px !important;
+    }
+}
+.cta-area.blog-img:before{
+    display: none !important;
+}
