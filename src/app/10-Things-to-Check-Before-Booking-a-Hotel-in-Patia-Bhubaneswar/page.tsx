@@ -17,7 +17,7 @@ export const generateMetadata = async (): Promise<Metadata> => {
     description:
       "Explore 10 important things to check before booking hotels near Patia, KIIT and Infocity, including location, room comfort, facilities, safety, reviews and pricing.",
       alternates: {
-    canonical: "https://abbhotels.in/10-Things-to-Check-Before-Booking-a-Hotel-in-Patia,Bhubaneswar",
+    canonical: "https://abbhotels.in/10-Things-to-Check-Before-Booking-a-Hotel-in-Patia-Bhubaneswar",
   },
 
     icons: {
